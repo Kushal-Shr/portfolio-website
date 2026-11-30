@@ -13,7 +13,7 @@ A year-round data engineering internship at Schnuck Markets, the St. Louis groce
 ## what I built
 
 - **Pipelines.** Python pipelines orchestrated in Apache Airflow, extracting from FastAPI services and loading into BigQuery.
-- **Data agents.** Two data agents and a set of automated workflows on Agent Engine. They lifted operational efficiency by 20%.
+- **Data agents.** Two data agents and a set of automated workflows on Agent Engine. 
 - **A migration.** More than ten legacy datasets moved from Oracle to BigQuery through automated Talend ETL jobs.
 - **Data quality.** Three core legacy datasets validated and cleansed by refactoring the stored procedures behind them, to 100% data quality.
 
