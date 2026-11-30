@@ -220,7 +220,6 @@ describe.skipIf(!hasDesign)('resume cross-check', () => {
   it('keeps the headline metrics', () => {
     const text = experience.map((e) => e.bullets.join(' ')).join(' ');
     for (const metric of [
-      '20%',
       '10+ datasets',
       '3 core',
       '100%',

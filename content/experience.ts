@@ -29,12 +29,12 @@ export const experience: readonly Experience[] = [
     resumeTitle: 'Data Engineering Intern - Year Round',
     bullets: [
       'Built Python data pipelines in Airflow: FastAPI in, BigQuery out',
-      'Built 2 data agents and automated workflows on Agent Engine, lifting operational efficiency 20%',
+      'Built 2 data agents and automated workflows on Agent Engine',
       'Migrated 10+ datasets from Oracle to BigQuery with automated Talend ETL jobs',
       'Cleansed 3 core legacy datasets by refactoring stored procedures: 100% data quality',
     ],
     summary:
-      'Airflow pipelines, 2 data agents (+20% efficiency), Oracle to BigQuery migration of 10+ datasets.',
+      'Airflow pipelines, 2 data agents, Oracle to BigQuery migration of 10+ datasets.',
     resumeBullets: [
       'Engineered Python-scripted data pipelines via Airflow, extracting from FastAPI and loading to BigQuery.',
       'Built 2 data agents and automated workflows on Agent Engine, accelerating operational efficiency by 20%.',
